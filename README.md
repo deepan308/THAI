@@ -1,6 +1,6 @@
 <h1>THAI Scheme Analysis Dashboard</h1>
 <p><strong>Location Focus:</strong> Nerur Village, Karur District, Tamil Nadu<br>
-<strong>Context:</strong> B.Com CA Frontend Project</p>
+<strong>Context:</strong> B.Com CA Testing Project</p>
 
 <p>A web-based interactive dashboard designed to visualize survey data collected from <strong>120 respondents</strong> regarding the <strong>Tamil Nadu Village Habitation Improvement (THAI) Scheme</strong>. It also includes a built-in portal for citizens to submit local infrastructure complaints and feedback.</p>
 
